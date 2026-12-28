@@ -1,0 +1,10 @@
+table,rows,missing_cells,cols_with_missing,full_row_duplicates,pk,pk_duplicates
+customers,99441,0,-,0,customer_id,0
+geolocation,1000163,0,-,261831,geolocation_zip_code_prefix,981148
+order_items,112650,0,-,0,order_id+order_item_id,0
+order_payments,103886,0,-,0,order_id+payment_sequential,0
+order_reviews,99224,145903,"review_comment_title, review_comment_message",0,review_id+order_id,0
+orders,99441,4908,"order_approved_at, order_delivered_carrier_date, order_delivered_customer_date",0,order_id,0
+products,32951,2448,"product_category_name, product_name_lenght, product_description_lenght, product_photos_qty, product_weight_g, product_length_cm, product_height_cm, product_width_cm",0,product_id,0
+sellers,3095,0,-,0,seller_id,0
+category_translation,71,0,-,0,product_category_name,0

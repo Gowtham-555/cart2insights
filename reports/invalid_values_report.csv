@@ -1,0 +1,9 @@
+,count
+order_items.price <= 0,0
+order_items.freight_value < 0,0
+order_payments.payment_value < 0,0
+order_payments.payment_type == 'not_defined',3
+order_reviews.review_score not in 1..5,0
+orders delivered before purchase,0
+orders: delivered but no delivery date,8
+order_items without parent order,0
